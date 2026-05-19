@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Master</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+    <div class="header">
+        <h1>Dice Master</h1>
+        <span class="tour-badge" id="tour-label">Tour 1</span>
+    </div>  
+    <div class="dice-zone" id="dice-zone">
+
+    </div>
+    <div class="player-active" id="player1">
+      <div class="player-top">
+       <div class="avatar p1-color">P1</div>
+       <div class="player-name">Mario
+       <div class="player-pts" id="pts1">0 pts</div>
+    </div>
+   </div>
+   <div class="progress-bg">
+    <div class="progress-bar" id="bar1" style="width: 0%"></div>
+   </div>
+   </div>
+
+   <div class="player" id="player2">
+    <div class="player-top">
+        <div class="avatar p2-color">P2</div>
+    <div>
+        <div class="player-name">Luigi</div>
+        <div class="player-pts" id="pts2">0 pts</div>
+    </div>
+    </div>
+    <div class="progress-bg">
+    <div class="progress-bar" id="bar2" style="width: 0%"></div> 
+    </div>
+   </div>
+   <div class="buttons">
+    <button id="btn-garder" onclick="garder()">GARDER</button>
+    <button id="btn-lancer" onclick="lancer()">LANCER</button>
+    </div>
+    </div>
+    <div class="multipliers"></div>
+       <div class="mult mult-x2 active" onclick="choisirMult(2)">×2</div>
+       <div class="mult mult-x3 active" onclick="choisirMult(3)">×3</div>
+        <div class="mult mult-x5 inactive" onclick="choisirMult(5)">×5</div>
+    </div>
+    <div id="message"></div>
+    </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>

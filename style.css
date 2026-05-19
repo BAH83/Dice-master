@@ -1,0 +1,171 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background: #1a1a2e;
+     display: flex;
+     justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    min-height: 100vh;
+    }
+
+.card {
+    background: #2a2a3e;
+    border-radius: 20px;
+    padding: 30px;
+    width: 420px;
+    }
+
+h1 {
+    color: #b06eff;
+    font-size: 28px;
+    display: inline-block;
+    }
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    }
+
+.tour-badge {
+     background: #3a3a4e;
+     color: white;
+     padding: 5px 14px;
+     border-radius: 20px;
+     font-size: 14px;
+    }
+
+.dice-zone {
+      background: #1e1e30;
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+.die {
+      width: 70px;
+      height: 70px;
+      background: #e8e8f0;
+      border-radius: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 10px;
+      cursor: pointer;
+      transition: transform 0.1s;
+    }
+
+.die:hover { transform: scale(1.05); }
+.die.selected { border: 3px solid #b06eff; }
+
+dot {
+      width: 10px;
+      height: 10px;
+      background: #5a5aff;
+      border-radius: 50%;
+    }
+
+.player {
+      background: #1e1e30;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+
+.player.active { border: 2px solid #5a5aff; }
+ 
+.player-top {
+    display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+.avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      color: white;
+      font-size: 13px;
+    }
+
+.p1-color { background: #e060a0; }
+.p2-color { background: #e060a0; }
+ 
+.player-name { font-weight: bold; color: white; }
+.player-pts { color: #4dd; font-size: 14px; }
+
+.progress-bg {
+      background: #3a3a4e;
+      border-radius: 6px;
+      height: 6px;
+    }
+
+.progress-bar {
+      height: 6px;
+      border-radius: 6px;
+      background: linear-gradient(to right, #ff6060, #ff60b0);
+    }
+   
+.buttons {
+      display: flex;
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+button {
+      flex: 1;
+      padding: 14px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: opacity 0.2s;
+    }
+
+button:hover { opacity: 0.85; }
+ 
+#btn-garder { background: #f5c542; color: #333; }
+#btn-lancer { background: #2ed8a0; color: #333; }
+
+.multipliers {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+.mult {
+      padding: 8px 18px;
+      border-radius: 8px;
+      font-weight: bold;
+      color: white;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+.mult.active { opacity: 1; }
+.mult.inactive { opacity: 0.4; }
+
+.mult-x2 { background: #9060ff; }
+.mult-x3 { background: #a060ff; }
+.mult-x5 { background: #5a5a6e; }
+
+ #message {
+    text-align: center;
+    color: #aaa;
+    margin-top: 10px;
+    font-size: 14px;
+    min-height: 20px;
+    }
